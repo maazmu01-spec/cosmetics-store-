@@ -1,0 +1,10 @@
+{
+  "name": "cosmetics-store-app-root",
+  "version": "1.0.0",
+  "description": "Root package to run backend and frontend concurrently",
+  "scripts": {
+    "dev:backend": "npm run dev --prefix backend",
+    "dev:frontend": "npm run dev --prefix frontend",
+    "dev": "start /B cmd /c \"npm run dev --prefix backend\" & npm run dev --prefix frontend"
+  }
+}
